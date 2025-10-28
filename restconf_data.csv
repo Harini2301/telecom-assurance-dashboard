@@ -1,0 +1,11 @@
+service,throughput_mbps,status
+VoIP,70,UP
+VoIP,94,DOWN
+VoIP,87,DOWN
+VoIP,97,UP
+VoIP,99,UP
+VoIP,97,UP
+VoIP,93,UP
+VoIP,73,UP
+VoIP,84,UP
+VoIP,79,UP
